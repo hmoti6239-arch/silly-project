@@ -1,0 +1,31 @@
+col-10 col-sm-8 col-lg-6
+
+profile-text
+She's a aspiring Softwere and web developer , she wants to freelance to gain experience. She in future will also become a Succesful founder to a web3 blockchain startup.
+she wants to model and she will one day although she has no idea how , She's also a really good artist , she specializes graphite portraits , she will sells sphosticated art for fun too.
+If that Interests you then follow journey with her❤️
+
+
+
+<div class="top-container">
+   <div class="container col-xxl-8 px-4 py-5"> 
+    <div class="row flex-lg-row align-items-center justify-content-between g-3 py-5"> 
+        <div class="col-lg-5" > 
+            <img class="robo" src="./futuristic-robot-using-laptop.png" class="d-block mx-lg-auto img-fluid" alt="robot" width="500" height="500" loading="eager"> </div> 
+        <div class="col-lg-4"  style="margin-left: -100px;">           
+            
+                <h1 class="display-5 fw-bold text-body-emphasis lh-1 mb-3">This is <span class="name"> Priya</span></h1> 
+                <h2 class="lead text-body-emphasis fw-bold">She's a   <span class="pro">  Developer</span></h2> 
+               <div class="col-lg-3 d-flex align-items-start justify-content-end"></div>
+                <img class="hand" src="./a5b55c5a-ac33-4bbc-aa38-1c023efaf9b5-removebg-preview.png" 
+            alt="robo hand" width="500" height="400" loading="eager" style="transform: translateY(-10px) translateX(-40px);"   ></div>
+                </div> 
+            
+        </div>
+        </div> 
+    </div>
+</div>
+
+hard n smart working 
+artistry 
+

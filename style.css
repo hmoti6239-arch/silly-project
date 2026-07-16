@@ -1,0 +1,150 @@
+.top-container{
+    background:radial-gradient(circle, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%) ;
+}
+
+.name{
+    font-family: "Pinyon Script", cursive;
+    font-size: 5rem;
+    margin: 50px auto 0 auto;
+    text-align: center;
+}
+
+    .pro{
+    font-family: "Henny Penny";
+    color: white;
+    text-align: center;
+}
+
+
+.middle-container {
+    margin: 100px 0;
+    margin-top: 0;
+    padding-top: 0;
+}
+
+
+    
+
+.pfp{
+max-width: 100%;
+    height: auto;
+}
+
+.text{
+    font-family: Molle;
+    color: orange;
+    text-align: center;
+    margin-top: 0;
+   
+    font-display: swap;
+}
+
+.body{
+font-family: Gelasio;
+text-align: center;
+margin-left: 0 auto ;
+max-width: 600px;
+font-size: 1.2em;
+margin-bottom: 0;
+padding-bottom: 0;
+ 
+
+}
+
+.hr{
+    border: dotted #eaf6f6 6px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    width: 4%;
+    margin: 80px auto;
+    margin-bottom: 10;
+    
+}
+
+.myskills{
+    font-family: "Molle";
+    color: orange;
+    text-align: center;
+    margin-left: 0 auto ;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    grid-template-rows: repeat(1, 1fr);
+    width: 50%;
+    margin: 100px auto 0 auto;
+    text-align: left;
+    row-gap: 2rem;
+}
+
+img {
+    overflow-inline: content-box;
+    overflow: clip;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+.smart{
+    font-family: "Gelasio";
+    text-align: center;
+}
+
+img {
+    overflow-inline: content-box;
+    overflow: clip;
+}
+.talk{
+    font-family: "Gelasio";
+    text-align: center;
+    
+}
+
+.contact{
+    font-family: "Molle";
+    text-align: center;
+    color: orange;
+    }
+
+    .bt{
+        display: block;
+    font-size: 1.17em;
+    color: red;
+    font-family: Gelasio;
+    text-align: center;
+    margin-top: 50px;
+}
+.contact-text{
+    width: 40%;
+    margin: 40px auto 60px;
+    text-align: center;
+}
+
+.btn{
+   
+    background: orange;
+    background-image: -webkit-linear-gradient(top, #d58412, #c37911);
+    background-image: -moz-linear-gradient(top, #d49611, #9e6111);
+    background-image: -ms-linear-gradient(top, #d48311, #9e6811);
+    background-image: -o-linear-gradient(top, #d48c11, #9e6811);
+    background-image: linear-gradient(to bottom, #d46c11, #9e5811);
+    -webkit-border-radius: 8;
+    -moz-border-radius: 8;
+    border-radius: 8px;
+    font-family: "Montserrat", sans-serif;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 10px 20px 10px 20px;
+    text-decoration: none;
+    margin: 10px 650px;
+}
+
+.bottom-container{
+    
+    background-color: orange;
+    padding: 50px 0 20px;
+}
